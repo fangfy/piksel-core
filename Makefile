@@ -285,7 +285,11 @@ update-metadata:
 
 cubedash-init: 
 	@echo "$(BLUE)Initializing Datacube Explorer...$(NC)"
-	$(DOCKER_COMPOSE) exec datacube-explorer cubedash-gen --init --all
+	$(DOCKER_COMPOSE) exec explorer cubedash-gen --init --all
+
+cubedash-all: 
+	@echo "$(BLUE)Initializing Datacube Explorer...$(NC)"
+	$(DOCKER_COMPOSE) exec explorer cubedash-gen --all
 
 # Product commands
 .PHONY: list-products all-products add-product rm-product check
@@ -330,7 +334,7 @@ LANDSATLOOK ?= https://landsatlook.usgs.gov/stac-server/
 
 # Default parameters for indexing
 Bbox ?= 105,-8,106,-5
-Date ?= 2025-01-01/2025-07-31
+Date ?= 2024-01-01/2025-07-31
 CollectionS2 ?= sentinel-2-l2a
 
 # Default parameters for LSX indexing (adjust these as appropriate)

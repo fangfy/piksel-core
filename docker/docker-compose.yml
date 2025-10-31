@@ -1,7 +1,7 @@
 services:
   postgres:
     image: postgis/postgis:16-3.5
-    platform: linux/x86_64
+    platform: linux/amd64
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_DB: ${POSTGRES_DB}
@@ -21,7 +21,7 @@ services:
     build:
       context: ../
       dockerfile: docker/odc/Dockerfile
-    platform: linux/x86_64
+    platform: linux/amd64
     environment:
       - ODC_DEFAULT_DB_USERNAME=${POSTGRES_USER}
       - ODC_DEFAULT_DB_DATABASE=${POSTGRES_DB}
@@ -48,7 +48,7 @@ services:
     build:
       context: ../
       dockerfile: docker/jupyter/Dockerfile
-    platform: linux/x86_64
+    platform: linux/amd64
     user: "jovyan"
     environment:
       # Database connection for ODC
@@ -103,7 +103,7 @@ services:
     build:
       args:
         ENVIRONMENT: deployment
-    platform: linux/x86_64
+    platform: linux/amd64
     environment:
       # Database connection for PostGIS
       - ODC_DEFAULT_DB_USERNAME=${POSTGRES_USER}
@@ -142,7 +142,7 @@ services:
     build:
       context: ../
       dockerfile: docker/ows/Dockerfile
-    platform: linux/x86_64
+    platform: linux/amd64
     environment:
       - ODC_DEFAULT_DB_USERNAME=${POSTGRES_USER}
       - ODC_DEFAULT_DB_DATABASE=${POSTGRES_DB}

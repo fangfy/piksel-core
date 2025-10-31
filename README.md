@@ -25,8 +25,8 @@ Follow these steps to get your ODC environment up and running:
 1.  **Clone the Repository:**
 
     ```bash
-    git clone https://github.com/piksel-ina/mini-piksel.git
-    cd mini-piksel/
+    git clone https://github.com/piksel-ina/piksel-core.git
+    cd piksel-core/
     ```
 
 2.  **Initialize Environment:**
@@ -87,13 +87,13 @@ Follow these steps to get your ODC environment up and running:
 8.  **Index Data (Example):**
 
     ```bash
-    make index-sentinel2a
+    make index-sentinel2
     ```
 
     This indexes Sentinel-2 L2A data with default parameters. You can customize the parameters by passing variables:
 
     ```bash
-    make index-sentinel2a Bbox='115,-10,117,-8' Date='2021-01-01/2021-01-31'
+    make index-sentinel2 Bbox='115,-10,117,-8' Date='2021-01-01/2021-01-31'
     ```
 
 ## For Developers
