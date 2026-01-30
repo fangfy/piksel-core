@@ -333,7 +333,7 @@ rm-product:
 LANDSATLOOK ?= https://landsatlook.usgs.gov/stac-server/
 
 # Default parameters for indexing
-Bbox ?= 105,-8,106,-5
+Bbox ?= 109,-1,110,0
 Date ?= 2024-01-01/2025-07-31
 CollectionS2 ?= sentinel-2-l2a
 
